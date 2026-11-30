@@ -1,1 +1,3 @@
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SasVel&rank_icon=percentile&hide_title=true&include_all_commits=true&theme=aura_dark)](https://github-stats-extended.vercel.app/api?username=SasVel&rank_icon=percentile&hide_title=true&include_all_commits=true&theme=aura_dark)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=SasVel&layout=compact&hide_title=true&langs_count=4&hide_values=true&theme=aura_dark)](https://github-stats-extended.vercel.app/api/top-langs?username=SasVel&layout=compact&hide_title=true&langs_count=4&hide_values=true&theme=aura_dark)
